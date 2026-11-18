@@ -1,5 +1,14 @@
 # PDF Accessibility Solutions
 
+> **CUNY AI Lab note:** this repository is a reference mirror of
+> [ASUCICREPO/PDF_Accessibility](https://github.com/ASUCICREPO/PDF_Accessibility).
+> It is **not** what serves the Lab's tool at
+> `tools.ailab.gc.cuny.edu/pdf-accessibility/`; that is
+> [CUNY-AI-Lab/pdf-accessibility-app](https://github.com/CUNY-AI-Lab/pdf-accessibility-app).
+> An engineering review of this code (Nov 2026) is summarized in that
+> repository's `docs/IMPROVEMENT_PLAN.md` (appendix); fix those findings
+> before deploying anything from here.
+
 This repository provides two complementary solutions for PDF accessibility:
 
 1. **PDF-to-PDF Remediation**: Processes PDFs and maintains the PDF format while improving accessibility.
