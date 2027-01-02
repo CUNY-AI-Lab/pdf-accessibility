@@ -1,5 +1,8 @@
 # PDF Accessibility Solutions
 
+> [!WARNING]
+> **Retired.** The CUNY AI Lab no longer runs this AWS deployment; its resources were deleted on October 28, 2026. This repository is kept for reference and gets no updates or security fixes. The Lab's current PDF Accessibility app is at <https://tools.ailab.gc.cuny.edu/pdf-accessibility/>.
+
 This repository provides two complementary solutions for PDF accessibility:
 
 1. **PDF-to-PDF Remediation**: Processes PDFs and maintains the PDF format while improving accessibility.
